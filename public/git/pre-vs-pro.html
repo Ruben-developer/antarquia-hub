@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRE vs PRO — diferencias por sitio — Antarquia</title>
+<meta name="description" content="Estado de los repositorios de antarquia.cl: diagramas, resúmenes y diferencias PRE/PRO.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/git/git.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<main class="wrap">
+<nav class="gitnav"><a href="/">antarquia.cl</a> / <a href="/git/">informes git</a></nav>
+<article>
+<h1>PRE vs PRO — diferencias por sitio</h1>
+<blockquote><p>Generado: 2026-12-09<br>Comparación de ramas: <code>origin/main</code> (PRO) contra <code>origin/develop</code> (PRE), y<br>comprobación en vivo de cada dominio beta contra su producción.<br>Repos: <code>~/Repositorios/&lt;sitio&gt;</code>.</p></blockquote>
+<h2>Resumen</h2>
+<table>
+<thead><tr>
+<th>Sitio</th>
+<th>PRE</th>
+<th>PRO</th>
+<th>¿Iguales?</th>
+<th>Commits</th>
+<th>Diferencia principal</th>
+</tr></thead><tbody>
+<tr><td>La Idea</td><td><code>laidea-beta</code></td><td><code>laidea</code></td><td><strong>No</strong></td><td>develop +3</td><td>PRE quita el botón «Filtros» de la línea temporal</td></tr>
+<tr><td>Por la Anarquía</td><td><code>porlaanarquia-beta</code></td><td><code>porlaanarquia</code></td><td><strong>No</strong></td><td>develop +4</td><td>PRE tiene 57 entradas del WordPress migradas</td></tr>
+<tr><td>Marea</td><td><code>marea-beta</code></td><td><code>marea</code></td><td><strong>No (divergidas)</strong></td><td>main +34 / develop +16</td><td>PRE perdió el catálogo real y 20 PDFs</td></tr>
+<tr><td>Punto de Ignición</td><td><code>puntodeignicion-beta</code></td><td><code>puntodeignicion</code></td><td><strong>Sí</strong></td><td>0 / 0</td><td>Sin diferencias</td></tr>
+<tr><td>Utils</td><td>—</td><td><code>utils</code></td><td><strong>No hay PRE</strong></td><td>main +6 / develop +1</td><td><code>develop</code> está atrasado; producción tiene 2 herramientas nuevas</td></tr>
+<tr><td>Dimensiones Anidadas</td><td>—</td><td>—</td><td><strong>No publicado</strong></td><td>develop +3</td><td>Solo CI y fuentes auto-hospedadas sin publicar</td></tr>
+<tr><td>Hub (apex)</td><td>—</td><td><code>antarquia.cl</code></td><td><strong>No hay PRE</strong></td><td>solo <code>main</code></td><td>—</td></tr>
+<tr><td>Mapas</td><td>—</td><td><code>cartografia</code> / <code>cordillera</code></td><td><strong>No hay PRE</strong></td><td>solo <code>main</code></td><td>—</td></tr>
+</tbody></table>
+<h2>Detalle</h2>
+<h3>La Idea — <code>laidea.antarquia.cl</code></h3>
+<ul><li><strong>PRO</strong>: <code>origin/main</code> <code>07a8c2e</code> · 2026-11-05</li><li><strong>PRE</strong>: <code>origin/develop</code> <code>72498a1</code> · 2026-11-11</li><li><strong>Diferencia</strong>: 3 commits en <code>develop</code>, 0 en <code>main</code>.</li><li><code>c485e8f</code> feat(timeline): quita el botón de filtros y deja buscar sin bloquear.</li><li><code>a6e563e</code> docs(bitacora).</li><li><code>72498a1</code> docs: AGENTS.md + agentes <code>ux-review</code> y <code>content-importer</code>.</li><li><strong>Archivos</strong>: <code>TimelineFilters.jsx</code> (−114 líneas), <code>TimelineView.jsx</code>,</li></ul>
+<p><code>AnarchistArchive.jsx</code>, tests y documentación. 9 archivos, +183 / −249.</p>
+<ul><li><strong>En vivo</strong>: el HTML pesa igual (2.021 B) pero los bundles cambian</li></ul>
+<p>(<code>index-6d2eb4b8.js</code> en PRO vs <code>index-1861c663.js</code> en PRE). El bundle de PRE ya no contiene la interfaz «Filtros»; el de PRO sí.</p>
+<ul><li><strong>Efecto visible</strong>: en beta no hay botón de filtros y la búsqueda está siempre</li></ul>
+<p>disponible.</p>
+<h3>Por la Anarquía — <code>porlaanarquia.antarquia.cl</code></h3>
+<ul><li><strong>PRO</strong>: <code>origin/main</code> <code>906614e</code> · 2026-11-08</li><li><strong>PRE</strong>: <code>origin/develop</code> <code>09ba18f</code> · 2026-11-14</li><li><strong>Diferencia</strong>: 4 commits en <code>develop</code>, 0 en <code>main</code>.</li><li><code>55099fe</code> feat: migrar 57 entradas del WordPress antiguo con imágenes grabadas.</li><li><code>09ba18f</code> feat: reubicar el archivo del WordPress en Eventos, Noticias, Lecturas y Comunicados.</li><li><code>c8c1702</code> docs: AGENTS.md.</li><li><code>fa76f62</code> sync: main en develop.</li><li><strong>Archivos</strong>: 82 archivos, +610 / −15. Incluye <strong>55 imágenes</strong> y <strong>2 PDFs</strong></li></ul>
+<p>nuevos en <code>assets/</code>.</p>
+<ul><li><strong>Datos</strong> (<code>main</code> → <code>develop</code>):</li><li><code>noticias.json</code>: 11 → 18 entradas.</li><li><code>agenda.json</code>: 9 → 22 entradas.</li><li><code>comunicados.json</code>: 5 → 11 entradas.</li><li><code>recortes.json</code>: 8 → 39 entradas.</li><li><strong>En vivo</strong>: la portada es idéntica (mismo SHA-256); los cuatro JSON de datos</li></ul>
+<p>son distintos en beta. El contenido migrado se ve en las secciones, no en la home.</p>
+<h3>Marea — <code>marea.antarquia.cl</code></h3>
+<ul><li><strong>PRO</strong>: <code>origin/main</code> <code>dde84ee</code> · 2026-12-05</li><li><strong>PRE</strong>: <code>origin/develop</code> <code>438f232</code> · 2026-11-24</li><li><strong>Diferencia</strong>: <strong>ramas divergidas</strong>: 34 commits en <code>main</code> que no están en</li></ul>
+<p><code>develop</code> y 16 en <code>develop</code> que no están en <code>main</code>.</p>
+<ul><li><strong>Solo en PRO (<code>main</code>)</strong>:</li><li>Catálogo real: <strong>21 fichas, las 21 con PDF</strong>.</li><li><strong>21 PDFs</strong> publicados en <code>pdfs/</code>.</li><li>Dos ediciones del catálogo vía Pages CMS (26-11 y 05-12).</li><li>Portadas: fuentes Liberation Serif/Sans, autor alineado a la izquierda,</li></ul>
+<p>acentos invertidos por colección.</p>
+<ul><li>Contador de descargas (PR #14) y ajustes de textos del inicio y del catálogo.</li><li><strong>Solo en PRE (<code>develop</code>)</strong>:</li><li>Catálogo reducido a <strong>2 fichas de muestra</strong> (1 con archivo).</li><li>Esquema nuevo de ficha: <code>precio</code>, <code>enlace</code>, <code>portada</code>; «tres estados» y</li></ul>
+<p>botones Encargar/Descargar.</p>
+<ul><li>Reexportación de Ellul (44 páginas) y dossier de investigación de Ramón Lagos.</li><li>Pie sin bloque de licencia.</li><li><strong>En vivo</strong>:</li><li><code>catalogo.json</code>: PRO 21 fichas (30.224 B) vs PRE 2 fichas (643 B).</li><li>Portada: 6.696 B en PRO vs 9.319 B en PRE.</li><li><code>app.js</code>: 30.597 B en PRO vs 33.440 B en PRE.</li><li>Los PDFs de PRO responden <code>200 application/pdf</code>; en PRE la mayoría devuelve</li></ul>
+<p>el HTML de la SPA porque no existen en <code>develop</code>.</p>
+<ul><li><strong>Riesgo</strong>: promover <code>develop</code> a <code>main</code> tal como está **borraría 20 PDFs y</li></ul>
+<p>reemplazaría el catálogo de 21 fichas por 2 de muestra**. Hay que sincronizar primero (llevar <code>main</code> a <code>develop</code>) antes de cualquier merge.</p>
+<h3>Punto de Ignición — <code>puntodeignicion.antarquia.cl</code></h3>
+<ul><li><strong>PRO</strong>: <code>origin/main</code> <code>a19c32c</code> · 2026-11-13</li><li><strong>PRE</strong>: <code>origin/develop</code> <code>a19c32c</code> (mismo commit).</li><li><strong>En vivo</strong>: home idéntica (18.502 B, mismo SHA-256).</li><li><strong>Sin diferencias.</strong></li></ul>
+<h3>Utils — <code>utils.antarquia.cl</code></h3>
+<ul><li><strong>PRE</strong>: no existe beta; GitHub Pages publica desde <code>main</code>.</li><li><strong>PRO</strong>: <code>origin/main</code> <code>a6b39db</code> · 2026-12-07</li><li><strong><code>develop</code></strong>: <code>0f0396d</code> · 2026-11-11, solo añade <code>AGENTS.md</code>.</li><li><strong>Diferencia</strong>: 6 commits en <code>main</code> que no están en <code>develop</code>:</li></ul>
+<p>Mapa Cordillera, límites comunales reales y zoom, atribución de límites, buscador de coordenadas/direcciones, futbolito + mapa mental, y Armonías de color + QR Imagen.</p>
+<ul><li><strong>Archivos</strong>: <code>develop</code> no tiene <code>utils/armonias.html</code> (343 líneas) ni</li></ul>
+<p><code>utils/qr-imagen.html</code> (473 líneas). <code>main</code> tiene 16 herramientas; <code>develop</code>, 14.</p>
+<ul><li><strong>Acción</strong>: <code>develop</code> está obsoleto; conviene resetearlo desde <code>main</code> o</li></ul>
+<p>abandonarlo como rama de revisión.</p>
+<h3>Dimensiones Anidadas — sin publicar</h3>
+<ul><li><strong>PRO</strong>: <code>origin/main</code> <code>dead8fe</code> · 2026-09-18</li><li><strong>PRE</strong>: <code>origin/develop</code> <code>30c1cb6</code> · 2026-11-01 (3 commits por delante).</li><li><strong>Diferencias</strong>: CI con validación HTML + gitleaks, y fuentes auto-hospedadas</li></ul>
+<p>(Inter / Space Grotesk) con <code>robots.txt</code> y <code>SECURITY.md</code>.</p>
+<ul><li><strong>No hay PRE ni PRO en vivo</strong>: no tiene DNS ni custom domain por decisión de</li></ul>
+<p>producto.</p>
+<h3>Hub — <code>antarquia.cl</code></h3>
+<ul><li>Solo <code>main</code> (<code>d450fe8</code>, 2026-11-12). No hay beta: el apex se publica desde</li></ul>
+<p><code>main</code>.</p>
+<h3>Mapas — <code>cartografia.antarquia.cl</code> y <code>cordillera.antarquia.cl</code></h3>
+<ul><li>Worker propio en <code>antarquia-hub/maps/worker</code>, desplegado solo desde <code>main</code>.</li><li>No hay beta.</li></ul>
+<h3>Glosa</h3>
+<ul><li><code>~/Repositorios/glosa</code>, solo <code>main</code> y <strong>sin remoto</strong>. No forma parte del</li></ul>
+<p>paraguas de antarquia.cl.</p>
+<h2>Cómo se comprobó</h2>
+<ol><li><code>git fetch --all --prune</code> en los ocho repos.</li><li><code>git rev-list --left-right --count origin/main...origin/develop</code> y</li></ol>
+<p><code>git diff --stat origin/main..origin/develop</code>.</p>
+<ol><li><code>curl</code> a cada dominio (PRO y beta) comparando tamaño y SHA-256 de la home y</li></ol>
+<p>de los datos servidos; cabeceras y PDFs cuando aplica.</p>
+<p>Regenerar los diagramas y digests: <code>bash ~/Repositorios/antarquia/git/generar.sh</code>.</p>
+</article>
+<footer class="foot"><p><a href="/git/">← Todos los informes</a> · <a href="mailto:antarquia@riseup.net">antarquia@riseup.net</a></p></footer>
+</main>
+</body>
+</html>

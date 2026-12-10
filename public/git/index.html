@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informes git — Antarquia</title>
+<meta name="description" content="Diagramas de ramas, resúmenes de actividad y diferencias entre beta y producción de los repositorios de antarquia.cl.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/git/git.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<main class="wrap">
+<nav class="gitnav"><a href="/">antarquia.cl</a> / informes git</nav>
+
+<header class="head head--simple">
+  <p class="eyebrow">antarquia.cl / git</p>
+  <h1>Informes git</h1>
+  <p class="lead">Estado de los repositorios del paraguas: grafo de commits, ramas,
+  actividad, contribuidores y despliegue. Cada sitio tiene su diagrama y su
+  resumen; la comparación PRE/PRO reúne las diferencias entre beta y producción.</p>
+</header>
+
+<p><a class="badge badge--diff" href="/git/pre-vs-pro.html">PRE vs PRO — diferencias por sitio →</a></p>
+
+<section class="repolist" aria-label="Repositorios">
+
+  <div class="repo">
+    <h2>La Idea</h2>
+    <span class="badge badge--diff">PRE ≠ PRO · develop +3</span>
+    <p class="meta">laidea.antarquia.cl · archivo histórico anarquista · 415 commits</p>
+    <p class="links"><a href="/git/laidea-gitdiagram.html">Diagrama</a> <a href="/git/laidea-gitdigest.html">Digest</a> <a href="https://laidea.antarquia.cl/">Sitio</a></p>
+  </div>
+
+  <div class="repo">
+    <h2>Por la Anarquía</h2>
+    <span class="badge badge--diff">PRE ≠ PRO · develop +4</span>
+    <p class="meta">porlaanarquia.antarquia.cl · noticias y difusión · 176 commits</p>
+    <p class="links"><a href="/git/porlaanarquia-gitdiagram.html">Diagrama</a> <a href="/git/porlaanarquia-gitdigest.html">Digest</a> <a href="https://porlaanarquia.antarquia.cl/">Sitio</a></p>
+  </div>
+
+  <div class="repo">
+    <h2>Marea</h2>
+    <span class="badge badge--diff">PRE ≠ PRO · divergidas</span>
+    <p class="meta">marea.antarquia.cl · M.A.R. Editorial Anarquista · main +34 / develop +16</p>
+    <p class="links"><a href="/git/marea-gitdiagram.html">Diagrama</a> <a href="/git/marea-gitdigest.html">Digest</a> <a href="https://marea.antarquia.cl/">Sitio</a></p>
+  </div>
+
+  <div class="repo">
+    <h2>Punto de Ignición</h2>
+    <span class="badge badge--same">PRE = PRO</span>
+    <p class="meta">puntodeignicion.antarquia.cl · videoteca ácrata · 15 commits</p>
+    <p class="links"><a href="/git/puntodeignicion-gitdiagram.html">Diagrama</a> <a href="/git/puntodeignicion-gitdigest.html">Digest</a> <a href="https://puntodeignicion.antarquia.cl/">Sitio</a></p>
+  </div>
+
+  <div class="repo">
+    <h2>Utils</h2>
+    <span class="badge">Sin PRE · main +6</span>
+    <p class="meta">utils.antarquia.cl · utilidades · GitHub Pages desde main · 22 commits</p>
+    <p class="links"><a href="/git/utils-antarquia-gitdiagram.html">Diagrama</a> <a href="/git/utils-antarquia-gitdigest.html">Digest</a> <a href="https://utils.antarquia.cl/">Sitio</a></p>
+  </div>
+
+  <div class="repo">
+    <h2>Dimensiones Anidadas</h2>
+    <span class="badge">Sin publicar · develop +3</span>
+    <p class="meta">visualización N-D · fuera de publicación por decisión de producto · 12 commits</p>
+    <p class="links"><a href="/git/dimensiones-anidadas-gitdiagram.html">Diagrama</a> <a href="/git/dimensiones-anidadas-gitdigest.html">Digest</a></p>
+  </div>
+
+  <div class="repo">
+    <h2>Hub</h2>
+    <span class="badge">Sin PRE · solo main</span>
+    <p class="meta">antarquia.cl (apex) · 16 commits</p>
+    <p class="links"><a href="/git/antarquia-hub-gitdiagram.html">Diagrama</a> <a href="/git/antarquia-hub-gitdigest.html">Digest</a> <a href="https://antarquia.cl/">Sitio</a></p>
+  </div>
+
+  <div class="repo">
+    <h2>Glosa</h2>
+    <span class="badge">Sin remoto · solo main</span>
+    <p class="meta">~/Repositorios/glosa · no forma parte del paraguas · 6 commits</p>
+    <p class="links"><a href="/git/glosa-gitdiagram.html">Diagrama</a> <a href="/git/glosa-gitdigest.html">Digest</a></p>
+  </div>
+
+</section>
+
+<p class="lead">Generado el 2026-12-09 desde los repos locales, con las referencias
+<code>origin/main</code> y <code>origin/develop</code>. Para regenerar:
+<code>bash ~/Repositorios/antarquia/git/generar.sh</code>.</p>
+
+<footer class="foot"><p><a href="mailto:antarquia@riseup.net">antarquia@riseup.net</a></p></footer>
+</main>
+</body>
+</html>
