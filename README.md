@@ -62,3 +62,9 @@ secretos. No hace falta crear ningún namespace por separado.
 
 El custom domain del Worker crea el registro proxied del apex. No deben quedar
 registros A apuntando a GitHub Pages.
+
+## Informes git
+
+`public/git/` publica en <https://antarquia.cl/git/> los diagramas de ramas,
+resúmenes de actividad y la comparación PRE/PRO de los repos del paraguas.
+Se generan desde `~/Repositorios/antarquia/git/` (`generar.sh` + `md2html.py`).
